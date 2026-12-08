@@ -24,9 +24,10 @@ jobs:
         java-version: |
           17
           21
-          23
+          25
+          latest
 
     - name: Build & Test with Maven
       run: |
         cd wildfly-common
-        mvn -B -ntp -N install --file pom.xml -Djava17.home="${{env.JAVA_HOME_17_X64}}" -Djava21.home="${{env.JAVA_HOME_21_X64}}"
+        mvn -B -ntp -N install --file pom.xml -Djava17.home="${{env.JAVA_HOME_17_X64}}" -Djava21.home="${{env.JAVA_HOME_21_X64}}" -Djava25.home="${{env.JAVA_HOME_25_X64}}"
